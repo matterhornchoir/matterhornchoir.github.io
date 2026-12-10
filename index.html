@@ -5,50 +5,76 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Matterhorn Yodel Choir Melbourne</title>
     <meta name="description" content="The Swiss Yodel Choir Matterhorn, Melbourne. Keeping Swiss yodelling alive in Victoria since 1969.">
-    <style>
-        :root {
-            --bg: #fbf8f6;
-            --text: #222;
-            --muted: #5a5a5a;
-            --accent: #b3121b;
-        }
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg: #161414;
-                --text: #eee;
-                --muted: #b5b0ae;
-                --accent: #ff5a5f;
-            }
-            img { filter: invert(0.9); }
-        }
-        * { box-sizing: border-box; }
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem 1rem;
-            background: var(--bg);
-            color: var(--text);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            text-align: center;
-        }
-        main { max-width: 34rem; }
-        img { width: 100%; max-width: 260px; height: auto; }
-        h1 { font-size: 1.8rem; margin: 1rem 0 0.25rem; }
-        .since { color: var(--muted); margin: 0 0 2rem; }
-        a { color: var(--accent); }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-    <img src="img/matterhorn-logo.png" alt="Matterhorn Choir logo" width="387" height="210">
-    <h1>Matterhorn Yodel Choir Melbourne</h1>
-    <p class="since">Keeping Swiss yodelling alive in Victoria since 1969</p>
-    <p>Our new website is on its way.</p>
-    <p>In the meantime, you can reach us at<br><a href="mailto:matterhornchoir@gmail.com">matterhornchoir@gmail.com</a></p>
+<header class="site-header">
+    <div class="wrap">
+        <a class="brand" href="index.html">
+            <img class="logo" src="img/matterhorn-logo.png" alt="" width="387" height="210">
+            Matterhorn Choir
+        </a>
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="photos.html">Photos</a></li>
+                <li><a href="sing-with-us.html">Sing with us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="wrap">
+    <figure class="hero">
+        <img src="img/choir-2019.jpg" alt="The choir in traditional Swiss dress, standing among gum trees" width="1400" height="632">
+        <figcaption>Swiss yodel choir, Melbourne, since 1969</figcaption>
+    </figure>
+
+    <div class="blocks">
+        <section class="block">
+            <h2>Next event</h2>
+            <p>No dates set yet. New events are announced here.</p>
+            <p><a href="events.html">All events</a></p>
+        </section>
+
+        <section class="block">
+            <h2>Sing with us</h2>
+            <p>Like to sing or yodel? Get in touch and we'll tell you about our rehearsals.</p>
+            <p><a class="button" href="sing-with-us.html">Sing with us</a></p>
+        </section>
+
+        <section class="block">
+            <h2>Book the choir</h2>
+            <p>Would you like the choir to sing at your event? Email us at <a href="mailto:matterhornchoir@gmail.com?subject=Booking%20the%20choir">matterhornchoir@gmail.com</a>.</p>
+        </section>
+
+        <section class="block">
+            <h2>Our story</h2>
+            <p>The choir was founded in 1969 by a few enthusiastic Swiss emigrants in Melbourne who were missing the folk traditions of Switzerland.</p>
+            <p><a href="about.html">Read more</a></p>
+        </section>
+    </div>
+
+    <section>
+        <h2>Latest photos</h2>
+        <div class="photos three">
+            <a href="img/2019-swiss-national-day/01.jpg"><img src="img/2019-swiss-national-day/01.jpg" alt="The choir standing in front of a Swiss flag" width="1200" height="805" loading="lazy"></a>
+            <a href="img/2019-swiss-national-day/02.jpg"><img src="img/2019-swiss-national-day/02.jpg" alt="The choir singing beside two alphorn players" width="1200" height="543" loading="lazy"></a>
+            <a href="img/2019-swiss-national-day/04.jpg"><img src="img/2019-swiss-national-day/04.jpg" alt="Choir members carrying large cow bells" width="1200" height="771" loading="lazy"></a>
+        </div>
+        <p><a href="photos.html">All photos</a></p>
+    </section>
 </main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p><strong>Matterhorn Choir</strong></p>
+        <p>Melbourne, founded 1969</p>
+        <p><a href="mailto:matterhornchoir@gmail.com">matterhornchoir@gmail.com</a></p>
+    </div>
+</footer>
 </body>
 </html>
